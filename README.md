@@ -53,8 +53,6 @@ This project helped me improve my understanding of:
 - Set design
 - Audio planning
 
-It also helped me think more carefully about how movement can show emotion.
-
 ## Future Improvements
 
 If I continued this project, I would improve the character rigs, refine the animation, add more detail to the garage, and make the final movement feel smoother and more expressive.
